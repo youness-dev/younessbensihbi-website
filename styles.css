@@ -70,3 +70,14 @@ nav li {
     display: inline;
     margin: 0 10px;
 }
+
+#contact a {
+    color: #1a1a2e;
+    font-weight: bold;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+#contact a:hover {
+    color: darkblue;
+}
