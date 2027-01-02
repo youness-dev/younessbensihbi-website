@@ -82,3 +82,10 @@ nav li {
 #contact a:hover {
     color: darkblue;
 }
+
+@media (max-width: 600px) {
+    nav li {
+        display: block;
+        margin: 0.5rem 0;
+    }
+}
